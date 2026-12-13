@@ -1,0 +1,25 @@
+# Secrets & Environment Files (keep templates)
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.local
+
+# Build Outputs & Dependencies
+backend/target/
+frontend/dist/
+frontend/node_modules/
+frontend/.tmp-test-bundle/
+*.log
+
+# IDE & OS Files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
